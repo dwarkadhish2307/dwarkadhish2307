@@ -41,9 +41,5 @@ I'm a 3rd-year **B.Tech Robotics & AI** student at World College of Technology &
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dwarkadhish2307&show_icons=true&theme=dark" alt="GitHub Stats" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=dwarkadhish2307&theme=dark" alt="GitHub Streak" />
 </p>
